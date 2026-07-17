@@ -1,0 +1,34 @@
+# ============================================================
+# Dobot Arm Control Center — .gitignore
+# ============================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Runtime-generated / local data — do not version
+logs/*.log
+logs/*.csv
+config/config.json
+config/camera_calibration.json
+exports/*
+
+# Keep the directories themselves in git
+!logs/.gitkeep
+!exports/.gitkeep
+!config/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Packaging
+build/
+dist/
+*.spec

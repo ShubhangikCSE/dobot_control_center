@@ -1,0 +1,22 @@
+# ============================================================
+# DOBOT ARM CONTROL CENTER — Python Dependencies
+# Tested against Python 3.12+
+# ============================================================
+
+# ---- GUI Framework ----
+customtkinter==5.2.2
+CTkMessagebox==2.7
+CTkToolTip==0.8
+
+# ---- Computer Vision / Camera ----
+opencv-python==4.10.0.84
+Pillow==10.4.0
+
+# ---- Robot Serial Communication ----
+pyserial==3.5
+
+# ---- Numerical / Kinematics ----
+numpy==1.26.4
+
+# ---- Packaging / Utilities ----
+python-dateutil==2.9.0.post0
